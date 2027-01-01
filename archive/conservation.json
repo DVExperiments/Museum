@@ -75,9 +75,16 @@
    "weather": "intact",
    "senate": "intact",
    "city": "intact",
-   "bookmaker": "intact"
+   "bookmaker": "altered"
   },
   "2026-11": {
+   "glacial": "intact",
+   "weather": "intact",
+   "senate": "intact",
+   "city": "intact",
+   "bookmaker": "altered"
+  },
+  "2026-12": {
    "glacial": "intact",
    "weather": "intact",
    "senate": "intact",
